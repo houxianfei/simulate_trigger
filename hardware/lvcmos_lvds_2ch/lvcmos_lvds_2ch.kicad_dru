@@ -1,0 +1,6 @@
+(version 1)
+(rule "LVDS fine routing"
+  (condition "A.NetName == '/TRIG+' || A.NetName == '/TRIG-' || A.NetName == '/DIR+' || A.NetName == '/DIR-'")
+  (constraint track_width (min 0.15mm))
+  (constraint clearance (min 0.13mm)))
+(rule "Prototype routed edge clearance" (constraint edge_clearance (min 0.30mm)))

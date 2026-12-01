@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "LVDS") (type "KiCad") (uri "${KIPRJMOD}/LVDS.pretty") (options "") (descr "Wire pads and mounting hole")))
